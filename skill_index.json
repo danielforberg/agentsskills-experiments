@@ -1,0 +1,29 @@
+{
+  "skills": [
+    {
+      "name": "nutrition-advisor",
+      "description": "Provides nutrition advice based on training intensity and duration.",
+      "path": ".agents/library/nutrition-advisor"
+    },
+    {
+      "name": "pythagoras-calculator",
+      "description": "Calculates the hypotenuse of a right-angled triangle given two sides.",
+      "path": ".agents/library/pythagoras-calculator"
+    },
+    {
+      "name": "micro-skill-name",
+      "description": "A short, 1-sentence description of what this micro-skill does. Use keywords the dispatcher can find.",
+      "path": ".agents/library/template"
+    },
+    {
+      "name": "vo2max-calculator",
+      "description": "Calculates estimated VO2 Max based on the Cooper Test (running distance in 12 minutes).",
+      "path": ".agents/library/vo2max-calculator"
+    },
+    {
+      "name": "weather-forecast",
+      "description": "Provides current weather reports and forecasts for a specified city.",
+      "path": ".agents/library/weather-forecast"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# System & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Logs & Temporary
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Gemini CLI (Contains settings, history, and cache)
+.gemini/
+gcli-request-*.json
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Drafts
+LINKEDIN_ARTICLE.md
+LINKEDIN_POST.md
